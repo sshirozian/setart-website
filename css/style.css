@@ -350,6 +350,8 @@ img { max-width: 100%; display: block; }
 
 .steps-list li { margin-bottom: 10px; }
 
+.steps-list-tight li { margin-bottom: 0; }
+
 .cta-box {
   text-align: center;
   max-width: var(--max-width);
