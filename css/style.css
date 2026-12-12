@@ -275,7 +275,8 @@ img { max-width: 100%; display: block; }
 
 .card h3 { color: var(--ink); }
 
-.contact-card {
+.contact-card,
+.card-centered {
   text-align: center;
 }
 
