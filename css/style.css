@@ -275,6 +275,27 @@ img { max-width: 100%; display: block; }
 
 .card h3 { color: var(--ink); }
 
+.contact-card {
+  text-align: center;
+}
+
+.contact-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.contact-icon svg {
+  width: 26px;
+  height: 26px;
+  color: var(--accent);
+}
+
 .card p { color: var(--muted); }
 
 .steps-list {
