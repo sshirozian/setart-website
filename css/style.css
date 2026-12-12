@@ -411,6 +411,35 @@ img { max-width: 100%; display: block; }
 .footer-contact a { color: var(--muted); text-decoration: none; }
 .footer-contact a:hover { color: var(--accent); }
 
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.footer-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--accent);
+  transition: background 0.15s, color 0.15s;
+}
+
+.footer-social a:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.footer-social svg {
+  width: 18px;
+  height: 18px;
+}
+
 .terms-note {
   background: #fff7e6;
   border: 1px solid #e3c98a;
