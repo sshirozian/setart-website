@@ -256,6 +256,35 @@ img { max-width: 100%; display: block; }
   margin-top: 1.6em;
 }
 
+.note-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.centered-text {
+  max-width: 700px;
+  margin: 0 auto 32px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.footer-contact {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.footer-contact a { color: var(--muted); text-decoration: none; }
+.footer-contact a:hover { color: var(--accent); }
+
 .terms-note {
   background: #fff7e6;
   border: 1px solid #e3c98a;
