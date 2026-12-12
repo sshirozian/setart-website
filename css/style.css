@@ -296,6 +296,36 @@ img { max-width: 100%; display: block; }
   color: var(--accent);
 }
 
+.social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.social-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.social-icon svg {
+  width: 20px;
+  height: 20px;
+  color: var(--accent);
+}
+
 .card p { color: var(--muted); }
 
 .steps-list {
