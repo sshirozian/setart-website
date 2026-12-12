@@ -356,6 +356,10 @@ img { max-width: 100%; display: block; }
 
 .steps-list-tight li { margin-bottom: 0; }
 
+.steps-list-wide {
+  max-width: 960px;
+}
+
 .cta-box {
   text-align: center;
   max-width: var(--max-width);
