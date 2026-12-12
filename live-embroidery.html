@@ -114,34 +114,184 @@
 <!-- Section 2: Terms and Conditions -->
 <section class="section" id="terms">
   <div class="terms">
-    <h2 style="text-align:center;">Terms &amp; Conditions</h2>
-    <div class="terms-note">
-      Draft placeholder — replace with SetArt's reviewed terms before publishing.
-    </div>
+    <h2 style="text-align:center;">Live Embroidery Services &ndash; Terms &amp; Conditions</h2>
 
-    <h3>Booking &amp; Payment</h3>
-    <p>A deposit is required to reserve your event date. The remaining balance is due before or on the day of the event. Dates are not confirmed until the deposit is received.</p>
+    <h3>1. Booking &amp; Payment</h3>
+    <p>A signed agreement and deposit are required to reserve an event date. Events are not confirmed until the deposit has been received. The remaining balance must be paid 3 days prior to the event unless otherwise agreed. Accepted payment methods may include Venmo, check, or cash. By submitting payment, you agree to the terms listed below including cancellation and refund policies. Failure to submit final payment may result in cancellation of services.</p>
 
-    <h3>Cancellations &amp; Rescheduling</h3>
-    <p>Cancellations made less than 14 days before the event may forfeit the deposit. Rescheduling requests are accommodated when possible, subject to availability.</p>
+    <h3>2. Event Duration</h3>
+    <p>Embroidery services are provided during the agreed service window. Setup and teardown time may be separate from service time unless otherwise specified. Additional time beyond the scheduled hours may be billed at an overtime rate.</p>
 
-    <h3>On-Site Requirements</h3>
-    <p>Client is responsible for providing adequate table space, seating, and access to power at the venue. SetArt is not responsible for delays caused by venue access issues.</p>
+    <h3>3. Setup Requirements</h3>
+    <p>The Client agrees to provide:</p>
+    <ul>
+      <li>A minimum workspace of approximately 10x10 feet</li>
+      <li>Access to at least one standard 110V electrical outlet</li>
+      <li>A stable table and seating area for embroidery equipment</li>
+      <li>Covered, dry, and safe working conditions</li>
+      <li>Reasonable access for equipment load-in and load-out</li>
+    </ul>
+    <p>Failure to provide proper power, space, and safe conditions may limit or prevent services.</p>
 
-    <h3>Guest Items</h3>
-    <p>SetArt provides standard blank items (e.g., totes, hats, patches) unless otherwise arranged in advance. Items brought by guests for embroidery are embroidered at their own risk.</p>
+    <h3>4. Setup &amp; Teardown Time</h3>
+    <p>On-site embroidery requires time to install and pack equipment. Typical setup requires 30&ndash;60 minutes before the event start. Teardown requires approximately 30&ndash;45 minutes after the event ends.</p>
 
-    <h3>Liability</h3>
-    <p>SetArt is not liable for delays, damages, or dissatisfaction arising from circumstances outside its control, including weather, venue restrictions, or guest volume exceeding planned capacity.</p>
+    <h3>5. Design Approval</h3>
+    <p>All embroidery details including item type, placement, and design must be approved prior to the event. The embroidery provider may decline designs that exceed stitch count or production limits. Changes requested after approval may incur additional fees.</p>
+
+    <h3>6. Production Limits</h3>
+    <p>Embroidery is planned to be completed during the scheduled event timeframe. Completion of all guest items cannot be guaranteed. Production time varies depending on design complexity and item type.</p>
+
+    <h3>7. Items Provided for Embroidery</h3>
+    <p>Clients or event guests typically provide items for embroidery unless otherwise agreed. The embroidery provider is not responsible for replacing items damaged during embroidery.</p>
+
+    <h3>8. Equipment Safety &amp; Liability</h3>
+    <p>Embroidery machines are specialized equipment and require a safe environment. The Client agrees to ensure guests do not handle machines or tools. The Client may be responsible for damage caused by guests or unsafe conditions.</p>
+
+    <h3>9. Cancellation &amp; Rescheduling</h3>
+    <p>Deposits are non-refundable due to scheduling commitments. If an event is canceled more than 30 days in advance, we may offer a partial refund or credit towards a future event at our discretion. One re-schedule request may be permitted based on availability. If an event needs to be re-scheduled due to unforeseen circumstances, we'll do our best to accommodate, but cannot guarantee availability on alternative dates.</p>
+
+    <h3>10. Force Majeure</h3>
+    <p>The embroidery provider will not be liable for failure to perform services due to circumstances beyond reasonable control such as severe weather, power outages, venue closures, natural disasters, or government restrictions.</p>
+
+    <h3>11. Travel Fees</h3>
+    <p>Events outside the standard service area may incur additional travel fees.</p>
+
+    <h3>12. Photography &amp; Marketing</h3>
+    <p>Photos or videos taken during events may be used for marketing or promotional purposes unless the Client requests otherwise in writing.</p>
+
+    <h3>13. Acceptance of Terms</h3>
+    <p>By submitting payment and confirming an event booking, the Client acknowledges and agrees to these Terms &amp; Conditions.</p>
   </div>
 </section>
 
 <!-- Section 3: Intake Form -->
-<section class="section" id="intake">
-  <div class="cta-box">
-    <h2>Book Your Event</h2>
-    <p class="centered-text">Start with a free consulting session to plan your event and build a custom embroidery experience. Submit the intake form below with your contact info, event date, start and end time, estimated guest count, and more. We'll follow up with an agreement and invoice — a 50% deposit is due within 48 hours of receipt, with the balance due 48 hours before your event.</p>
-    <a class="btn btn-primary" data-form="liveEmbroideryIntakeFormUrl" data-ready-label="Fill Out Intake Form" href="#">Fill Out Intake Form</a>
+<section class="section section-alt" id="intake">
+  <div class="container">
+    <h2 style="text-align:center;">Live Embroidery Event Intake Form</h2>
+    <p class="centered-text">Tell us about your event below. Submitting this form opens an email to our team with your details &mdash; we'll follow up with availability, an agreement, and an invoice.</p>
+
+    <form class="intake-form" id="intakeForm">
+      <fieldset class="form-fieldset">
+        <legend>Client Information</legend>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="clientName">Client Name</label>
+            <input type="text" id="clientName" name="clientName" required />
+          </div>
+          <div class="form-group">
+            <label for="organization">Organization</label>
+            <input type="text" id="organization" name="organization" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" />
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-fieldset">
+        <legend>Event Details</legend>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="eventName">Event Name</label>
+            <input type="text" id="eventName" name="eventName" />
+          </div>
+          <div class="form-group">
+            <label for="eventDate">Event Date</label>
+            <input type="date" id="eventDate" name="eventDate" />
+          </div>
+          <div class="form-group">
+            <label for="venueName">Venue Name</label>
+            <input type="text" id="venueName" name="venueName" />
+          </div>
+          <div class="form-group">
+            <label for="venueAddress">Venue Address</label>
+            <input type="text" id="venueAddress" name="venueAddress" />
+          </div>
+          <div class="form-group">
+            <label for="guestCount">Estimated Guest Count</label>
+            <input type="number" id="guestCount" name="guestCount" min="1" />
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-top:18px;">
+          <label>Event Type</label>
+          <div class="radio-row">
+            <label class="radio-item"><input type="radio" name="eventType" value="Indoor" /> Indoor</label>
+            <label class="radio-item"><input type="radio" name="eventType" value="Outdoor" /> Outdoor</label>
+            <label class="radio-item"><input type="radio" name="eventType" value="Covered Outdoor" /> Covered Outdoor</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-fieldset">
+        <legend>Items to Be Embroidered</legend>
+        <div class="checkbox-grid">
+          <label class="checkbox-item"><input type="checkbox" name="items" value="Hats" /> Hats</label>
+          <label class="checkbox-item"><input type="checkbox" name="items" value="Jackets" /> Jackets</label>
+          <label class="checkbox-item"><input type="checkbox" name="items" value="Sweatshirts" /> Sweatshirts</label>
+          <label class="checkbox-item"><input type="checkbox" name="items" value="Tote Bags" /> Tote Bags</label>
+          <label class="checkbox-item"><input type="checkbox" name="items" value="Napkins" /> Napkins</label>
+          <label class="checkbox-item"><input type="checkbox" name="items" value="Teddy Bears" /> Teddy Bears</label>
+          <label class="checkbox-item"><input type="checkbox" name="items" value="Wine Bags" /> Wine Bags</label>
+          <label class="checkbox-item"><input type="checkbox" name="items" value="Luggage Tags" /> Luggage Tags</label>
+          <label class="checkbox-item"><input type="checkbox" name="items" value="Towels" /> Towels</label>
+        </div>
+        <div class="form-group" style="margin-top:14px;">
+          <label for="itemsOther">Other</label>
+          <input type="text" id="itemsOther" name="itemsOther" />
+        </div>
+      </fieldset>
+
+      <fieldset class="form-fieldset">
+        <legend>Workspace Requirements</legend>
+        <div class="yesno-row">
+          <span>Table provided by venue</span>
+          <span class="yesno-options">
+            <label class="radio-item"><input type="radio" name="tableProvided" value="Yes" /> Yes</label>
+            <label class="radio-item"><input type="radio" name="tableProvided" value="No" /> No</label>
+          </span>
+        </div>
+        <div class="yesno-row">
+          <span>Electrical outlet available</span>
+          <span class="yesno-options">
+            <label class="radio-item"><input type="radio" name="outletAvailable" value="Yes" /> Yes</label>
+            <label class="radio-item"><input type="radio" name="outletAvailable" value="No" /> No</label>
+          </span>
+        </div>
+        <div class="yesno-row">
+          <span>Parking for equipment unloading</span>
+          <span class="yesno-options">
+            <label class="radio-item"><input type="radio" name="parkingAvailable" value="Yes" /> Yes</label>
+            <label class="radio-item"><input type="radio" name="parkingAvailable" value="No" /> No</label>
+          </span>
+        </div>
+        <div class="yesno-row">
+          <span>Any stairs or access restrictions</span>
+          <span class="yesno-options">
+            <label class="radio-item"><input type="radio" name="accessRestrictions" value="Yes" /> Yes</label>
+            <label class="radio-item"><input type="radio" name="accessRestrictions" value="No" /> No</label>
+          </span>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-fieldset">
+        <legend>Additional Notes</legend>
+        <div class="form-group">
+          <textarea id="notes" name="notes" placeholder="Anything else we should know?"></textarea>
+        </div>
+      </fieldset>
+
+      <div class="cta-box">
+        <button type="submit" class="btn btn-primary">Submit Intake Form</button>
+        <p class="form-note">This opens your email app with the details filled in, addressed to SetArt.</p>
+      </div>
+    </form>
   </div>
 </section>
 
@@ -157,6 +307,7 @@
 
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
+<script src="js/intake-form.js"></script>
 <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
