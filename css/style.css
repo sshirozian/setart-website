@@ -316,7 +316,7 @@ img { max-width: 100%; display: block; }
 .social-list {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 4px;
   margin-top: 4px;
 }
 
