@@ -11,10 +11,9 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   tabButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
       activate(btn.dataset.tab);
-      history.replaceState(null, "", "#" + btn.dataset.tab);
-      document.querySelector(".tabs-bar").scrollIntoView({ block: "start" });
     });
   });
 
