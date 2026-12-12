@@ -34,8 +34,20 @@
   <p>Elegant embroidery at your event — an interactive, on-site experience for weddings, corporate events, and private parties.</p>
 </section>
 
-<!-- Section 1: What is Live Embroidery -->
-<section class="section section-alt" id="about">
+<div class="tabs-bar">
+  <nav class="tabs-nav" role="tablist" aria-label="Live Embroidery sections">
+    <button class="tab-btn" data-tab="about" role="tab">Overview</button>
+    <button class="tab-btn" data-tab="service-options" role="tab">Service Options</button>
+    <button class="tab-btn" data-tab="how-it-works" role="tab">How It Works</button>
+    <button class="tab-btn" data-tab="menu" role="tab">Embroidery Menu</button>
+    <button class="tab-btn" data-tab="event-setup" role="tab">Event Setup</button>
+    <button class="tab-btn" data-tab="terms" role="tab">Terms &amp; Conditions</button>
+    <button class="tab-btn" data-tab="intake" role="tab">Book Your Event</button>
+  </nav>
+</div>
+
+<!-- Tab: Overview -->
+<div class="tab-panel" id="about" role="tabpanel">
   <div class="container">
     <h2 style="text-align:center;">What Is Live Embroidery?</h2>
     <p class="centered-text">At SetArt Embroidery, we bring custom embroidery to your live events, adding creativity and personal touches that make your occasion truly unique and memorable. Perfect for corporate or private events, weddings, and parties.</p>
@@ -54,10 +66,10 @@
       </div>
     </div>
   </div>
-</section>
+</div>
 
-<!-- Service options -->
-<section class="section" id="service-options">
+<!-- Tab: Service Options -->
+<div class="tab-panel" id="service-options" role="tabpanel">
   <div class="container">
     <h2 style="text-align:center;">Service Options</h2>
     <p class="centered-text">SetArt Embroidery offers live embroidery in two different ways.</p>
@@ -72,10 +84,10 @@
       </div>
     </div>
   </div>
-</section>
+</div>
 
-<!-- How it works -->
-<section class="section section-alt" id="how-it-works">
+<!-- Tab: How It Works -->
+<div class="tab-panel" id="how-it-works" role="tabpanel">
   <div class="container">
     <h2 style="text-align:center;">How It Works</h2>
     <ol class="steps-list">
@@ -88,18 +100,18 @@
       Each item takes about 5–10 minutes to complete per machine, with 6–10 items completed per machine on average. Your guest count and number of requested items determine how many machines and helpers we bring — some embroidery pre-work may also be done in advance to speed up on-site personalization.
     </div>
   </div>
-</section>
+</div>
 
-<!-- Embroidery menu -->
-<section class="section" id="menu">
+<!-- Tab: Embroidery Menu -->
+<div class="tab-panel" id="menu" role="tabpanel">
   <div class="container">
     <h2 style="text-align:center;">Embroidery Menu</h2>
     <p class="centered-text" style="margin-bottom:0;">We provide an embroidery menu featuring font types, icon designs, and thread colors — fully customizable to match your event's theme. Item selection and embroidery placement are discussed and approved together during your consulting session.</p>
   </div>
-</section>
+</div>
 
-<!-- Event setup requirements -->
-<section class="section section-alt" id="event-setup">
+<!-- Tab: Event Setup -->
+<div class="tab-panel" id="event-setup" role="tabpanel">
   <div class="container">
     <h2 style="text-align:center;">Event Setup</h2>
     <p class="centered-text" style="margin-bottom:16px;">To ensure a smooth experience at your event, we require:</p>
@@ -110,10 +122,10 @@
       <li>45–60 minutes of setup time</li>
     </ul>
   </div>
-</section>
+</div>
 
-<!-- Section 2: Terms and Conditions -->
-<section class="section" id="terms">
+<!-- Tab: Terms and Conditions -->
+<div class="tab-panel" id="terms" role="tabpanel">
   <div class="terms">
     <h2 style="text-align:center;">Live Embroidery Services &ndash; Terms &amp; Conditions</h2>
 
@@ -164,10 +176,10 @@
     <h3>13. Acceptance of Terms</h3>
     <p>By submitting payment and confirming an event booking, the Client acknowledges and agrees to these Terms &amp; Conditions.</p>
   </div>
-</section>
+</div>
 
-<!-- Section 3: Intake Form -->
-<section class="section section-alt" id="intake">
+<!-- Tab: Intake Form -->
+<div class="tab-panel" id="intake" role="tabpanel">
   <div class="container">
     <h2 style="text-align:center;">Live Embroidery Event Intake Form</h2>
     <p class="centered-text">Tell us about your event below. Submitting this form opens an email to our team with your details &mdash; we'll follow up with availability, an agreement, and an invoice.</p>
@@ -294,7 +306,7 @@
       </div>
     </form>
   </div>
-</section>
+</div>
 
 <footer class="site-footer">
   <div class="footer-contact">
@@ -309,6 +321,7 @@
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
 <script src="js/intake-form.js"></script>
+<script src="js/tabs.js"></script>
 <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

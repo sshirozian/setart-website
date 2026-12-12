@@ -145,6 +145,52 @@ img { max-width: 100%; display: block; }
   }
 }
 
+/* ---------- Tabs ---------- */
+
+.tabs-bar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.tabs-nav {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+  scrollbar-width: thin;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  padding: 18px 16px;
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--muted);
+  cursor: pointer;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+}
+
+.tab-btn:hover { color: var(--ink); }
+
+.tab-btn.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.tab-panel {
+  display: none;
+  padding: 56px 24px;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
 /* ---------- Hero ---------- */
 
 .hero {
