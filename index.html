@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SetArt | Personalized & Live Embroidery</title>
+<meta name="description" content="SetArt offers personalized embroidery orders and live embroidery experiences for events." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <!-- Swap this for <img src="assets/logo.png" alt="SetArt"> once you upload your logo -->
+      <span class="brand-wordmark">SetArt</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="personalized-embroidery.html">Personalized Embroidery</a></li>
+      <li><a href="live-embroidery.html">Live Embroidery</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Handmade, Personal, Unforgettable</h1>
+  <p>SetArt brings custom embroidery to you — order a personalized piece, or book us for a live embroidery experience at your next event.</p>
+</section>
+
+<section class="section">
+  <div class="card-grid">
+    <div class="card">
+      <h3>Personalized Embroidery</h3>
+      <p>Order a custom embroidered piece made just for you — pick your style, thread color, and name or initials.</p>
+      <a class="btn btn-primary" href="personalized-embroidery.html">Order Yours</a>
+    </div>
+    <div class="card">
+      <h3>Live Embroidery Events</h3>
+      <p>Bring SetArt to your wedding, party, or corporate event for a one-of-a-kind, interactive embroidery experience.</p>
+      <a class="btn btn-primary" href="live-embroidery.html">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> SetArt. All rights reserved.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

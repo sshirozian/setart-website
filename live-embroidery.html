@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Live Embroidery | SetArt</title>
+<meta name="description" content="Book SetArt's live embroidery experience for your next event." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="brand-wordmark">SetArt</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="personalized-embroidery.html">Personalized Embroidery</a></li>
+      <li><a href="live-embroidery.html">Live Embroidery</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Live Embroidery</h1>
+  <p>An interactive embroidery experience for weddings, corporate events, parties, and more — guests pick their style and walk away with a custom piece made on the spot.</p>
+</section>
+
+<!-- Section 1: What is Live Embroidery -->
+<section class="section section-alt" id="about">
+  <div class="container">
+    <h2 style="text-align:center;">What Is Live Embroidery?</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>The Experience</h3>
+        <p>We set up an embroidery station at your event. Guests choose a font style and thread color, add their name or initials, and watch their piece get embroidered live.</p>
+      </div>
+      <div class="card">
+        <h3>Our Offering</h3>
+        <p>Perfect for weddings, birthdays, corporate gatherings, and brand activations. We handle setup, supplies, and staffing — you just pick the date.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 2: Terms and Conditions -->
+<section class="section" id="terms">
+  <div class="terms">
+    <h2 style="text-align:center;">Terms &amp; Conditions</h2>
+    <div class="terms-note">
+      Draft placeholder — replace with SetArt's reviewed terms before publishing.
+    </div>
+
+    <h3>Booking &amp; Payment</h3>
+    <p>A deposit is required to reserve your event date. The remaining balance is due before or on the day of the event. Dates are not confirmed until the deposit is received.</p>
+
+    <h3>Cancellations &amp; Rescheduling</h3>
+    <p>Cancellations made less than 14 days before the event may forfeit the deposit. Rescheduling requests are accommodated when possible, subject to availability.</p>
+
+    <h3>On-Site Requirements</h3>
+    <p>Client is responsible for providing adequate table space, seating, and access to power at the venue. SetArt is not responsible for delays caused by venue access issues.</p>
+
+    <h3>Guest Items</h3>
+    <p>SetArt provides standard blank items (e.g., totes, hats, patches) unless otherwise arranged in advance. Items brought by guests for embroidery are embroidered at their own risk.</p>
+
+    <h3>Liability</h3>
+    <p>SetArt is not liable for delays, damages, or dissatisfaction arising from circumstances outside its control, including weather, venue restrictions, or guest volume exceeding planned capacity.</p>
+  </div>
+</section>
+
+<!-- Section 3: Intake Form -->
+<section class="section section-alt" id="intake">
+  <div class="cta-box">
+    <h2>Book Your Event</h2>
+    <p>Tell us about your event and we'll follow up with availability and pricing.</p>
+    <a class="btn btn-primary" data-form="liveEmbroideryIntakeFormUrl" data-ready-label="Fill Out Intake Form" href="#">Fill Out Intake Form</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> SetArt. All rights reserved.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
