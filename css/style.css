@@ -253,6 +253,14 @@ img { max-width: 100%; display: block; }
   background: var(--surface);
 }
 
+.section-tight-top {
+  padding-top: 16px;
+}
+
+.hero-tight-bottom {
+  padding-bottom: 32px;
+}
+
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
