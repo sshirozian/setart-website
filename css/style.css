@@ -191,6 +191,10 @@ img { max-width: 100%; display: block; }
   display: block;
 }
 
+.tab-panel .card h3 {
+  text-align: center;
+}
+
 /* ---------- Hero ---------- */
 
 .hero {
