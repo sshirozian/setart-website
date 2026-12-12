@@ -61,4 +61,16 @@ Then visit `http://localhost:8000`.
 3. On GitHub: repo **Settings → Pages → Source**, select the `main` branch and `/ (root)` folder, then save.
 4. Your site will be live at `https://<your-username>.github.io/setart-website/`.
 
-When you're ready to move to a custom domain, add a `CNAME` file with your domain name and update your domain's DNS to point at GitHub Pages.
+## Custom domain (setartshop.com)
+
+A `CNAME` file pointing to `setartshop.com` is already in this repo. To finish setup:
+
+1. At your domain registrar, add these DNS records:
+   - **A records** for the apex domain (`setartshop.com`) pointing to:
+     - `185.199.108.153`
+     - `185.199.109.153`
+     - `185.199.110.153`
+     - `185.199.111.153`
+   - **CNAME record** for `www.setartshop.com` pointing to `sshirozian.github.io`
+2. In the GitHub repo's **Settings → Pages**, under "Custom domain," enter `setartshop.com` and save.
+3. Wait for DNS to propagate (minutes to a few hours), then enable **Enforce HTTPS** in that same Pages settings page.
