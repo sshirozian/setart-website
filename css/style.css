@@ -184,7 +184,7 @@ img { max-width: 100%; display: block; }
 
 .tab-panel {
   display: none;
-  padding: 56px 24px;
+  padding: 24px 24px 40px;
 }
 
 .tab-panel.active {
