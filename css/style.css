@@ -265,6 +265,10 @@ img { max-width: 100%; display: block; }
   padding-top: 16px;
 }
 
+.section-tight-bottom {
+  padding-bottom: 16px;
+}
+
 .hero-tight-bottom {
   padding-bottom: 32px;
 }
