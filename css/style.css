@@ -401,7 +401,7 @@ img { max-width: 100%; display: block; }
 }
 
 .note-box {
-  background: var(--bg);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 18px 22px;
