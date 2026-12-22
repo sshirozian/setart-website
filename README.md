@@ -27,14 +27,8 @@ If any of those source documents change, update `live-embroidery.html` (and `js/
    ```html
    <img src="assets/logo.png" alt="SetArt">
    ```
-2. **Personalized embroidery order form** — once you have a Google Form, paste its URL into `js/config.js`:
-   ```js
-   const SETART_CONFIG = {
-     personalizedEmbroideryFormUrl: "https://forms.gle/your-form-id",
-   };
-   ```
-   The "Submit Your Order" button on the Personalized Embroidery page goes live automatically once this is filled in — until then it shows "Coming Soon".
-3. **Live embroidery intake form** — this one is a real, working form (no Google Form needed). On submit, it opens the visitor's email client with a pre-filled message addressed to `setartdesigns@gmail.com`. To change the destination email, edit `INTAKE_EMAIL` in `js/intake-form.js`. If you'd rather use a Google Form here instead, swap the `<form id="intakeForm">` block for a CTA button following the same `data-form` pattern used on the Personalized Embroidery page.
+2. **Personalized embroidery order form** — the Google Form is embedded directly on the Personalized Embroidery page via an `<iframe>`. To change which form shows, replace the `src` URL on the `<iframe>` in `personalized-embroidery.html` with your new form's embed link (Google Forms → Send → the `<>` embed tab).
+3. **Live embroidery intake form** — this one is a real, working form (no Google Form needed). On submit, it opens the visitor's email client with a pre-filled message addressed to `setartdesigns@gmail.com`. To change the destination email, edit `INTAKE_EMAIL` in `js/intake-form.js`.
 
 ## Previewing locally
 
