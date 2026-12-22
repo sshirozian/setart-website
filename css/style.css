@@ -417,7 +417,7 @@ img { max-width: 100%; display: block; }
   color: var(--muted);
   font-size: 0.95rem;
   max-width: 700px;
-  margin: 0 auto;
+  margin: 24px auto 0;
 }
 
 .centered-text {
